@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+venv/
+env/
+.env
+.venv
+
+# LLM 配置(API Key,绝不能提交!)
+.env
+.env.local
+
+# 测试 / 缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 项目特定
+outputs/*.md
+outputs/*.json
+!outputs/.gitkeep
+
+# HelloAgents trace / 记忆文件
+memory/
+*.jsonl
+
+# Jupyter 临时
+.ipynb_checkpoints/
